@@ -3,6 +3,7 @@ package com.example.catsticker;
 import javafx.application.Application;
 import javafx.scene.Group;
 import javafx.scene.paint.Paint;
+import javafx.scene.shape.Circle;
 import javafx.scene.shape.Ellipse;
 import javafx.scene.shape.Polygon;
 import javafx.stage.Stage;
@@ -48,6 +49,17 @@ public class SillyCat extends Application {
         line6.setStrokeWidth(3);
 
         //nose
+        Line line7 = new Line(170, 215, 190, 215);
+        line7.setStrokeWidth(2);
+
+        Line line8 = new Line(180, 205, 180, 215);
+        line8.setStrokeWidth(2);
+
+        //eyes
+        Circle cir1 = new Circle(160, 190, 8);
+        cir1.setStroke(Color.RED);
+
+        Circle cir2 = new Circle(195, 190, 8);
 
 
 
@@ -57,7 +69,8 @@ public class SillyCat extends Application {
 
 
 
-        group.getChildren().addAll(polygon1, polygon2, ellipse, line1, line2, line3, line4, line5, line6);
+
+        group.getChildren().addAll(polygon1, polygon2, ellipse, line1, line2, line3, line4, line5, line6, line7, line8, cir1, cir2);
 
         //Setup scene
         Scene scene = new Scene(group, 400, 400, Color.SKYBLUE);
